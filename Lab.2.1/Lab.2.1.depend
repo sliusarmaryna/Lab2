@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1791024464 source:c:\users\lenovo\desktop\ЛР інформатика\lab.2.1\main.c
+	<stdio.h>
+	<stdlib.h>
+	<math.h>
+
